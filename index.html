@@ -1,262 +1,128 @@
-<!-- =========================
-     index.html
-========================= -->
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>prakashkumar-khant-resume</title>
-
-<link rel="stylesheet" href="style.css">
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10223b">
+  <meta name="description" content="Prakashkumar Khant — M.Sc. ICT student and aspiring software developer. Explore academic and personal web applications, live demos and GitHub repositories.">
+  <title>Prakashkumar Khant | Software Developer Portfolio</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./polish.css">
+  <link rel="preload" href="./assets/fonts/dm-sans-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="./assets/fonts/space-grotesk-bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="icon" href="./favicon.png" type="image/png">
+  <script src="./script.js" defer></script>
 </head>
-
 <body>
-
-<div class="resume web-mode">
-
-    <!-- HEADER -->
-
-    <div class="header">
-
-        <div>
-
-            <h1>PRAKASHKUMAR KHANT</h1>
-
-            <p>
-                M.Sc ICT Student <br>
-                Bharuch, Gujarat - 392011 <br>
-                9727669930 <br>
-                prakashkhant1923@gmail.com
-            </p>
-
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Prakash Khant, home"><span class="monogram" aria-hidden="true">PK</span><span>Prakash Khant<span class="brand-sub">Developer portfolio</span></span></a>
+      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <div id="menu" class="nav-menu">
+        <a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a>
+        <a class="button nav-cta" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <p class="availability"><span></span> Open to internship opportunities</p>
+        <h1>Prakashkumar<br><span>Khant.</span></h1>
+        <p class="role">M.Sc. ICT student &amp; aspiring software developer</p>
+        <p class="intro">I build practical, database-driven web applications and enjoy learning how software works, from the interface to the backend.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button secondary" href="https://github.com/prakashkhant" target="_blank" rel="noopener noreferrer">GitHub profile</a>
         </div>
-
-        <button onclick="downloadPDF()">
-            Download Resume
-        </button>
-
+        <div class="hero-meta"><span>Bharuch, Gujarat, India</span><span class="dot">·</span><a href="https://www.linkedin.com/in/prakashkumar-khant-b6012a2a0/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+      </div>
+      <div class="hero-art">
+        <div class="feature-spot">
+          <div class="feature-top"><span>Latest project</span><span class="live-pill"><span></span> Live demo</span></div>
+          <h2>SupportDesk 2.0</h2>
+          <p>IT helpdesk management system</p>
+          <div class="preview-frame">
+            <div class="frame-bar"><i></i><i></i><i></i><span>SupportDesk — Employee workspace</span></div>
+            <button class="image-button" data-show="supportdesk" aria-label="Enlarge SupportDesk employee dashboard screenshot">
+              <span class="screenshot support-shot"><img src="./assets/supportdesk.jpeg" alt="Actual SupportDesk employee workspace with tickets and service request overview" width="1306" height="694"></span>
+            </button>
+          </div>
+          <div class="feature-bottom"><span>React.js · PHP · MySQL · WebSocket</span><a href="https://itdesk.freedev.app/" target="_blank" rel="noopener noreferrer">Open demo</a></div>
+        </div>
+      </div>
+    </section>
+    <div class="summary-band">
+      <div class="wrap summary-grid">
+        <div><strong>4</strong><span>Featured projects</span></div>
+        <div><strong>2</strong><span>Live web applications</span></div>
+        <div><strong>2027</strong><span>Expected M.Sc. graduation</span></div>
+      </div>
     </div>
-
-    <!-- MAIN -->
-
-    <div class="main">
-
-        <!-- LEFT -->
-
-        <div class="left">
-
-            <!-- PROFILE LINKS -->
-
-            <div class="section">
-
-                <h2>PROFILE LINKS</h2>
-
-                <div class="info">
-
-                    <p>
-                        GitHub:<br>
-
-                        <a href="https://github.com/prakashkhant"
-                           target="_blank">
-
-                           github.com/prakashkhant
-
-                        </a>
-                    </p>
-
-                    <p>
-                        LinkedIn:<br>
-
-                        <a href="https://linkedin.com/in/prakashkumar-khant-b6012a2a0"
-                           target="_blank">
-
-                           prakashkumar-khant-b6012a2a0
-
-                        </a>
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- SKILLS -->
-
-            <div class="section">
-
-                <h2>SKILLS</h2>
-
-                <div class="skill">
-                    <span>Java</span>
-                    <div class="bar">
-                        <div class="fill" style="width:85%"></div>
-                    </div>
-                </div>
-
-                <div class="skill">
-                    <span>Node.js</span>
-                    <div class="bar">
-                        <div class="fill" style="width:78%"></div>
-                    </div>
-                </div>
-
-                <div class="skill">
-                    <span>PHP</span>
-                    <div class="bar">
-                        <div class="fill" style="width:88%"></div>
-                    </div>
-                </div>
-
-                <div class="skill">
-                    <span>ASP.NET MVC</span>
-                    <div class="bar">
-                        <div class="fill" style="width:80%"></div>
-                    </div>
-                </div>
-
-                <div class="skill">
-                    <span>HTML & CSS</span>
-                    <div class="bar">
-                        <div class="fill" style="width:90%"></div>
-                    </div>
-                </div>
-
-                <div class="skill">
-                    <span>JavaScript</span>
-                    <div class="bar">
-                        <div class="fill" style="width:82%"></div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- LANGUAGES -->
-
-            <div class="section">
-
-                <h2>LANGUAGES</h2>
-
-                <div class="info">
-
-                    <p>English</p>
-
-                    <p>Hindi</p>
-
-                    <p>Gujarati</p>
-
-                </div>
-
-            </div>
-
+    <section class="section wrap" id="projects">
+      <div class="section-heading"><div><p class="kicker">Portfolio</p><h2>Selected work</h2></div><p>Academic and personal applications built to explore real software workflows.</p></div>
+      <article class="project flagship">
+        <div class="flagship-copy">
+          <p class="project-type">M.Sc. ICT · Semester 3</p>
+          <h3>SupportDesk 2.0</h3>
+          <p class="project-sub">IT Helpdesk Management System</p>
+          <p>Centralized IT support platform for employees, technical agents, managers and administrators, with role-based workflows and real-time interactions.</p>
+          <ul class="feature-list"><li>Ticket assignment, tracking and resolution</li><li>Service requests, asset management and knowledge base</li><li>Real-time communication, reports and notifications</li></ul>
+          <div class="tech"><span>React.js</span><span>PHP</span><span>MySQL</span><span>REST APIs</span><span>WebSocket</span></div>
+          <div class="project-actions"><a class="button primary" href="https://itdesk.freedev.app/" target="_blank" rel="noopener noreferrer">Live demo</a><a class="button secondary" href="https://github.com/prakashkhant/SupportDesk-v2" target="_blank" rel="noopener noreferrer">Source code</a></div>
+          <details class="previous"><summary>Earlier version: SupportDesk 1.0</summary><p>My M.Sc. ICT Semester 2 project used ASP.NET Core MVC, C#, Entity Framework and SQL Server.</p><a href="https://github.com/prakashkhant/SupportDesk" target="_blank" rel="noopener noreferrer">View original repository</a></details>
         </div>
-
-        <!-- RIGHT -->
-
-        <div class="right">
-
-            <!-- SUMMARY -->
-
-            <div class="right-section">
-
-                <h2>PROFESSIONAL SUMMARY</h2>
-
-                <div class="item">
-
-                    <p>
-                        Currently pursuing M.Sc ICT at Veer Narmad South Gujarat
-                        University (VNSGU) with knowledge of web development and
-                        programming technologies including Java, PHP, ASP.NET MVC,
-                        Node.js, and JavaScript. Passionate about software
-                        development, problem solving, and learning modern
-                        technologies while seeking opportunities to gain
-                        professional experience in the IT industry.
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- EDUCATION -->
-
-            <div class="right-section">
-
-                <h2>EDUCATION</h2>
-
-                <div class="item">
-
-                    <h3>M.Sc ICT</h3>
-
-                    <h4>Veer Narmad South Gujarat University (VNSGU)</h4>
-
-                    <p>2025 - 2027</p>
-
-                </div>
-
-                <div class="item">
-
-                    <h3>B.Sc Computer Science</h3>
-
-                    <h4>2021 - 2024</h4>
-
-                    <p>CGPA: 7.8</p>
-
-                </div>
-
-            </div>
-
-            <!-- PROJECTS -->
-
-            <div class="right-section">
-
-                <h2>PROJECTS</h2>
-
-                <div class="item">
-
-                    <h3>Healthy Recipes Management System</h3>
-
-                    <h4>Java Enterprise Project</h4>
-
-                    <p>
-                        Developed a Java Enterprise based web application for
-                        managing healthy recipes, food categories, and nutritional
-                        details with database connectivity and user authentication.
-                    </p>
-
-                </div>
-
-                <div class="item">
-
-                    <h3>Support Desk Management System</h3>
-
-                    <h4>ASP.NET MVC Project</h4>
-
-                    <p>
-                        Developed an ASP.NET MVC based support desk system for
-                        managing incidents, departments, employee tasks, and
-                        ticket tracking with role-based login system.
-                    </p>
-
-                </div>
-
-            </div>
-
+        <div class="flagship-visual">
+          <div class="workflow-title">How it works</div>
+          <div class="workflow">
+            <div class="workflow-step"><span class="step-mark">E</span><div><strong>Employee</strong><span>Reports an issue or requests IT service</span></div></div><div class="connector"></div>
+            <div class="workflow-step"><span class="step-mark">M</span><div><strong>Manager</strong><span>Reviews and assigns work</span></div></div><div class="connector"></div>
+            <div class="workflow-step"><span class="step-mark">T</span><div><strong>Technical agent</strong><span>Investigates and updates the ticket</span></div></div><div class="connector"></div>
+            <div class="workflow-step last"><span class="step-mark">✓</span><div><strong>Resolution</strong><span>Progress and status are visible to users</span></div></div>
+          </div>
+          <p class="workflow-note">An administrator manages the platform, users and configuration.</p>
         </div>
-
-    </div>
-
-</div>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
-
-<script src="script.js"></script>
-
+      </article>
+      <div class="project-grid">
+        <article class="project compact">
+          <div class="project-visual rise-visual">
+            <div class="visual-label"><span>RiseUp</span><small>Personal productivity</small></div>
+            <div class="rise-illustration" aria-hidden="true"><div class="check-card"><div class="check-row"><i>✓</i><b></b></div><div class="check-row"><i>✓</i><b></b></div><div class="check-row"><i></i><b></b></div></div><div class="mini-clock"><span></span></div></div>
+          </div>
+          <div class="compact-copy"><p class="project-type">Personal project</p><h3>RiseUp</h3><p class="project-sub">Personal productivity web app</p><p>A daily task management application with Progressive Web App support for an app-like experience.</p><div class="tech"><span>PHP</span><span>JavaScript</span><span>PWA</span></div><div class="project-actions"><a class="button primary" href="https://riseup-prakash.freedev.app/" target="_blank" rel="noopener noreferrer">Live demo</a><a class="button secondary" href="https://github.com/prakashkhant/rise-up" target="_blank" rel="noopener noreferrer">Source code</a></div></div>
+        </article>
+        <article class="project compact">
+          <div class="project-visual recipe-visual">
+            <button class="image-button" data-show="recipehub" aria-label="Enlarge original RecipeHub home page screenshot"><span class="screenshot recipe-shot"><img src="./assets/recipehub.png" alt="Actual Healthy Recipes home page, featuring a green navigation and food categories" width="1920" height="1080" loading="lazy"></span></button>
+          </div>
+          <div class="compact-copy"><p class="project-type">M.Sc. ICT · Semester 1</p><h3>RecipeHub</h3><p class="project-sub">Healthy recipe sharing platform</p><p>A Java EE application to browse, share and manage recipes, with authentication, comments and an admin dashboard.</p><div class="tech"><span>Java EE</span><span>JSF</span><span>EJB</span><span>JPA</span><span>MySQL</span></div><div class="project-actions"><a class="button secondary" href="https://github.com/prakashkhant/RecipeHub" target="_blank" rel="noopener noreferrer">Source code</a></div></div>
+        </article>
+        <article class="project compact">
+          <div class="project-visual nexus-visual"><div class="visual-label"><span>NexusHub</span><small>Multi-module web portal</small></div><div class="nexus-illustration" aria-hidden="true"><span>Blog</span><span>News</span><span>Code</span><span>Media</span></div></div>
+          <div class="compact-copy"><p class="project-type">B.Sc. Computer Science</p><h3>NexusHub</h3><p class="project-sub">Multi-module content portal</p><p>A PHP portal bringing together blogs, news, entertainment and programming resources, with user access and administrative controls.</p><div class="tech"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-actions"><a class="button secondary" href="https://github.com/prakashkhant/NexusHub-Multi-Module-Web-Portal" target="_blank" rel="noopener noreferrer">Source code</a></div></div>
+        </article>
+      </div>
+      <a class="all-work" href="https://github.com/prakashkhant" target="_blank" rel="noopener noreferrer">Explore all my repositories on GitHub</a>
+    </section>
+    <section class="about-section" id="about"><div class="wrap about-grid"><div><p class="kicker">About me</p><h2>Learning by building.</h2></div><div><p>I'm a Computer Science graduate currently pursuing an M.Sc. in Information and Communication Technology at Veer Narmad South Gujarat University, Surat.</p><p>Across academic and personal projects, I've explored frontend development, backend APIs, database integration and application architecture. I'm looking for an opportunity to learn from experienced developers and contribute to real-world projects.</p><a href="#contact" class="text-link">Let's connect</a></div></div></section>
+    <section class="section wrap" id="skills"><div class="section-heading"><div><p class="kicker">Technical exposure</p><h2>Tools &amp; technologies</h2></div><p>Technologies I've used through coursework and hands-on project development.</p></div>
+      <div class="skills-grid">
+        <div class="skill-group"><span class="skill-symbol" aria-hidden="true">&lt;/&gt;</span><h3>Frontend</h3><div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React.js</span><span>Bootstrap</span></div></div>
+        <div class="skill-group"><span class="skill-symbol" aria-hidden="true">{ }</span><h3>Backend</h3><div class="skill-list"><span>PHP</span><span>Java EE</span><span>C#</span><span>ASP.NET Core MVC</span><span>REST APIs</span></div></div>
+        <div class="skill-group"><span class="skill-symbol" aria-hidden="true">DB</span><h3>Databases</h3><div class="skill-list"><span>MySQL</span><span>SQL Server</span><span>SQL</span><span>JPA</span><span>Entity Framework</span></div></div>
+        <div class="skill-group"><span class="skill-symbol" aria-hidden="true">_</span><h3>Development tools</h3><div class="skill-list"><span>Git</span><span>GitHub</span><span>VS Code</span><span>NetBeans</span><span>Visual Studio</span><span>XAMPP</span></div></div>
+      </div>
+    </section>
+    <section class="education-section" id="education"><div class="wrap education-grid"><div><p class="kicker">Education</p><h2>My academic journey</h2><p>Computer science to information and communication technology.</p></div><div class="timeline">
+      <article><span class="timeline-dot"></span><p class="date">2025 – 2027 <span>Currently pursuing</span></p><h3>M.Sc. Information and Communication Technology</h3><p>J.P. Dawer Department of ICT, Veer Narmad South Gujarat University, Surat</p></article>
+      <article><span class="timeline-dot"></span><p class="date">2021 – 2024</p><h3>B.Sc. Computer Science</h3><p>Narmada College of Science and Commerce</p><p class="cgpa">CGPA: 7.89</p></article>
+    </div></div></section>
+    <section class="contact-section wrap" id="contact">
+      <div class="contact-panel"><div><p class="kicker">Get in touch</p><h2>Let's build something<br>together.</h2><p>Open to software development and web development internships or entry-level opportunities.</p><a class="button contact-button" href="mailto:prakashkhant1923@gmail.com">Email me</a></div><div class="contact-links"><div><span>Email</span><a href="mailto:prakashkhant1923@gmail.com">prakashkhant1923@gmail.com</a><button id="copyEmail" class="copy-button" type="button">Copy email</button><span id="copyStatus" aria-live="polite" class="copy-status"></span></div><div><span>Professional network</span><a href="https://www.linkedin.com/in/prakashkumar-khant-b6012a2a0/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><div><span>Code and projects</span><a href="https://github.com/prakashkhant" target="_blank" rel="noopener noreferrer">GitHub</a></div></div></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>© 2026 Prakashkumar Khant</span><a href="#home">Back to top</a></footer>
+  <dialog id="screenshotDialog" aria-labelledby="dialogTitle"><div class="dialog-header"><h2 id="dialogTitle">Project screenshot</h2><button type="button" class="dialog-close" aria-label="Close screenshot">Close</button></div><div id="dialogImage"></div><p class="dialog-caption">Original screenshot from the project.</p></dialog>
 </body>
 </html>
